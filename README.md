@@ -140,8 +140,8 @@ STARTUP_ARGUMENTS=+server.tags monthly,vanilla +server.maxplayers 100
 This container includes the RCON CLI tool for server management. You can execute RCON commands like:
 
 ```bash
-docker exec rustserver rcon-cli status
-docker exec rustserver rcon-cli "say Hello Players!"
+docker exec rustserver rcon status
+docker exec rustserver rcon "say Hello Players!"
 ```
 
 ## Volumes

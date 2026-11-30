@@ -76,7 +76,7 @@ COPY branding /branding
 
 RUN mkdir -p /steamcmd/rust && \
     (ls /home/steam/server/*.sh >/dev/null 2>&1 && chmod +x /home/steam/server/*.sh || true) && \
-    ln -sf /usr/bin/rcon-cli /usr/bin/rcon && \
+    install -m 755 /home/steam/server/rcon /usr/bin/rcon && \
     chown -R root:root /steamcmd/rust
 WORKDIR /home/steam/server
 

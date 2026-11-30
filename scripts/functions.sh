@@ -76,9 +76,9 @@ shutdown_server() {
   
   if [ -f /home/steam/server/rcon.yaml ]; then
     LogInfo "Sending save and quit command via RCON"
-    rcon-cli --config /home/steam/server/rcon.yaml "save"
+    rcon-cli -t web --config /home/steam/server/rcon.yaml "save"
     sleep 2
-    rcon-cli --config /home/steam/server/rcon.yaml "quit"
+    rcon-cli -t web --config /home/steam/server/rcon.yaml "quit"
     
     # Wait for graceful shutdown
     for i in {1..30}; do
