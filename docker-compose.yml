@@ -10,6 +10,7 @@ services:
       - 28015:28015/udp
       - 28016:28016
       - 28016:28016/udp
+      - 28017:28017/udp
       - 28082:28082
     environment:
       GENERATE_SETTINGS: true
