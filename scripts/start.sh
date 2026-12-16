@@ -10,6 +10,7 @@ WORLD_SIZE=$(get_var "WORLD_SIZE" "3500")
 MAX_PLAYERS=$(get_var "MAX_PLAYERS" "50")
 SERVER_PORT=$(get_var "SERVER_PORT" "${DEFAULT_PORT:-28015}")
 RCON_PORT=$(get_var "RCON_PORT" "28016")
+QUERY_PORT=$(get_var "QUERY_PORT" "${RCON_PORT}")
 APP_PORT=$(get_var "APP_PORT" "28082")
 RCON_PASSWORD=$(get_var "RCON_PASSWORD" "admin")
 OXIDE_ENABLED=$(get_var "OXIDE_ENABLED" "false")
@@ -124,6 +125,7 @@ LogAction "Starting Rust server"
 LogInfo "Server: ${SERVER_NAME}"
 LogInfo "Port: ${SERVER_PORT}"
 LogInfo "RCON Port: ${RCON_PORT}"
+LogInfo "Query Port: ${QUERY_PORT}"
 LogInfo "App Port: ${APP_PORT}"
 LogInfo "Max Players: ${MAX_PLAYERS}"
 LogInfo "Map Type: ${MAP_TYPE}"
